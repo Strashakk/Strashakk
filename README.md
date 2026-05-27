@@ -1,5 +1,9 @@
-## Hi there 👋
-
+## Hi im @Strashakk👋
+- 📚 Currently studying FIT BUT
+- 👀 I'm interested in coding, technology, videogames, music and Manuls/Palla's cats
+- 🌻 Currently working on Strashakk/slevobot
+- 🤓 Trying to learn Python
+- 
 <!--
 **Strashakk/Strashakk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
